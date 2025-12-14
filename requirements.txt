@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langgraph
+pydantic
+httpx
+python-dotenv
+chromadb
+sentence-transformers
+pypdf
+unstructured
+beautifulsoup4
+langchain-groq
+langchain-community
