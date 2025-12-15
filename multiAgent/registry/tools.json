@@ -1,0 +1,25 @@
+[
+  {
+    "tool_id": "pdf_mcp",
+    "name": "PDF Knowledge MCP",
+    "description": "Answer questions from enterprise PDFs",
+    "source_type": "pdf",
+    "capabilities": ["ingest", "search", "summarize"],
+    "endpoint": "http://localhost:9001",
+    "input_schema": { "query": "string" },
+    "output_schema": {
+      "answer": "string",
+      "sources": "list"
+    }
+  },
+  {
+    "tool_id": "github_mcp",
+    "name": "GitHub MCP",
+    "description": "Query repositories and issues",
+    "source_type": "github",
+    "capabilities": ["search", "summarize"],
+    "endpoint": "http://localhost:9002",
+    "input_schema": { "query": "string" },
+    "output_schema": { "answer": "string" }
+  }
+]
